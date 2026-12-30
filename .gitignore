@@ -1,0 +1,28 @@
+# Secrets
+.env
+.env.*
+!.env.example
+appsettings.*.local.json
+*.pem
+*.p8
+*.p12
+*.jks
+*.keystore
+
+# .NET
+bin/
+obj/
+TestResults/
+*.user
+
+# Node, Vite and Expo
+node_modules/
+dist/
+coverage/
+.expo/
+*.log
+
+# Editors and OS
+.vs/
+.idea/
+.DS_Store
